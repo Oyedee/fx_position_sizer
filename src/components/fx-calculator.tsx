@@ -77,9 +77,9 @@ export function FxCalculator() {
   const form = useForm<FormValues>({
     resolver: zodResolver(formSchema),
     defaultValues: {
-      accountBalance: 10000,
-      riskPercentage: 1,
-      rewardPercentage: 2,
+      accountBalance: 6000,
+      riskPercentage: 0.5,
+      rewardPercentage: 1,
       stopLoss: 20,
       currencyPair: "EUR/USD",
       accountCurrency: "USD",
